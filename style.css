@@ -1,0 +1,243 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      font-family: Arial, sans-serif;
+      color: #333;
+      line-height: 1.5;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 24px;
+      list-style: none;
+      margin-bottom: 60px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    p {
+      font-size: 16px;
+    }
+ 
+    h2 {
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    h3 {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    a {
+      color: #333;
+    }
+
+    #hero h1 {
+      color: #333;
+      font-weight: bold;
+      font-size: 40px;
+    }
+
+    #hero a {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 8px 24px;
+      background-color: #333;
+      color: white;
+      text-decoration: none;
+    }
+
+     #skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    #skills li {
+      background-color: #eee;
+      padding: 8px 16px;
+    }
+
+    #contact ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .hero {
+      padding: 60px 24px;
+      display: flex;
+      flex-direction: column;  
+      align-items: center;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      margin-bottom: 60px;
+    }
+
+    .hero-heading {
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .hero-short-title {
+      margin-bottom: 8px;
+    }
+
+    .hero-short-description {
+      margin-bottom: 8px;
+
+    }
+
+    .about {
+      padding: 40px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      margin-bottom: 60px;
+    }
+
+    .about-heading {
+      margin-bottom: 24px;
+    }
+
+    .skills {
+      padding: 40px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      margin-bottom: 60px;
+    }
+
+    .skills-heading {
+      margin-bottom: 24px;
+    }
+
+    .projects {
+      padding: 40px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      margin-bottom: 60px;
+    }
+
+    .projects-heading {
+      margin-bottom: 24px;
+    }
+
+    .project-card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 24px;
+      background-color: #ffffff;
+    }
+
+    .project-name {
+      margin-bottom: 16px;
+    }
+
+    .project-short-description {
+      margin-bottom: 8px;
+    }
+
+    .project-tech-used {
+      margin-bottom: 8px;
+    }
+
+    .contact {
+      padding: 40px 24px;
+      display: flex;
+      flex-direction: column; 
+      align-items: flex-start;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      min-height: 400px;
+      margin-bottom: 60px;
+    }
+
+    .contact-heading {
+      margin-bottom: 24px;
+    }
+
+    .contact-list {
+      list-style: none;
+    }
+
+    .footer {
+      padding: 40px 24px;
+      display: flex;
+      justify-content: flex-start;
+      gap: 8px;
+      width: 100%;
+    }
+
+     @media (max-width: 768px) {
+      nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+      }
+      
+      .hero {
+      padding: 40px 16px;
+      margin-bottom: 24px;
+    }
+
+      .about {
+      padding: 32px 16px;
+      margin-bottom: 24px;
+    }
+
+      .skills {
+      padding: 32px 16px;
+      margin-bottom: 24px;
+    }
+
+    .projects {
+      padding: 32px 16px;
+      margin-bottom: 24px;
+    }
+
+      .project-card {
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+      
+      .contact {
+      padding: 40px 24px;
+    }
+
+    .footer {
+      padding: 32px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    }
